@@ -1,0 +1,20 @@
+[ERROR] Tests run: 9, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.054 s <<< FAILURE! -- in ua.edu.duikt.lab8.TransferLimitsAcceptanceTest
+[ERROR] ua.edu.duikt.lab8.TransferLimitsAcceptanceTest.rejectsDailyTotalAboveLimit -- Time elapsed: 0.023 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:257)
+	at ua.edu.duikt.lab8.TransferLimitsAcceptanceTest.rejectsDailyTotalAboveLimit(TransferLimitsAcceptanceTest.java:71)
+
+[ERROR] Failures: 
+[ERROR]   TransferLimitsAcceptanceTest.rejectsDailyTotalAboveLimit:71 expected: <false> but was: <true>
+[ERROR] Tests run: 9, Failures: 1, Errors: 0, Skipped: 0
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.6.1:test (default-test) on project lab8-vendor-acceptance-tests: There are test failures.
+[ERROR] 
+[ERROR] See /Users/mcaleg2006/IdeaProjects/java-lab-08-vendor-acceptance-tests/target/surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
